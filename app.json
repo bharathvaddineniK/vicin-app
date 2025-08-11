@@ -13,17 +13,38 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "This app uses Face ID for secure and convenient authentication to access your Vicin account.",
+        "NSBiometricUsageDescription": "This app uses biometric authentication (Face ID or Touch ID) for secure and convenient access to your Vicin account."
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "This app uses Face ID for secure and convenient authentication to access your Vicin account."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "d8cfac38-ab59-46e5-8f19-00def7e2f6dc"
+      }
     }
   }
 }

@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "496409922839",
+    "project_id": "vicinapp-4df1d",
+    "storage_bucket": "vicinapp-4df1d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496409922839:android:37ee85900be210f14b7b52",
+        "android_client_info": {
+          "package_name": "com.vicin.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "496409922839-ol3jksgtbdm9ojlihn21oju6vhff3cr2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmjOXYx4JH_zcqvhk7OjHriTqZUuIS5nI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "496409922839-ol3jksgtbdm9ojlihn21oju6vhff3cr2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "496409922839-epn3s02s2h200tsqsuqjt28s5t8al7p8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.vicin.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
